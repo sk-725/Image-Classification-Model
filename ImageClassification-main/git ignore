@@ -1,0 +1,14 @@
+# Virtual envs & cache
+.venv/
+__pycache__/
+*.pyc
+
+# Dataset and artifacts
+data/
+runs/
+*.pt
+*.onnx
+*.tar.gz
+
+# Editor
+.vscode/

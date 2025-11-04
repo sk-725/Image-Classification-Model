@@ -1,0 +1,57 @@
+:root {
+  --bg: #0b1020;
+  --card: #121a33;
+  --text: #e7ecff;
+  --muted: #9bb0ffcc;
+  --accent: #6aa3ff;
+  --accent-2: #32d6a6;
+  --border: #24315d;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: radial-gradient(1200px 600px at 70% -200px, #1b2450, #0b1020 60%);
+  color: var(--text); font-family: system-ui, Segoe UI, Roboto, sans-serif;
+}
+.wrap { max-width: 760px; margin: 40px auto; padding: 0 16px; }
+header h1 { margin: 0 0 6px; letter-spacing: .3px; }
+.subtitle { margin: 0 0 16px; color: var(--muted); }
+
+.info {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(220px,1fr));
+  gap: 10px; margin-bottom: 16px; color: var(--muted);
+}
+.card {
+  background: linear-gradient(180deg, rgba(30,43,94,.5), rgba(18,26,51,.7));
+  border: 1px solid var(--border); border-radius: 16px; padding: 16px;
+  box-shadow: 0 10px 30px rgba(10,15,40,.4), inset 0 1px 0 rgba(255,255,255,.06);
+}
+
+.uploader {
+  display: flex; align-items: center; justify-content: center;
+  height: 140px; border: 1.5px dashed var(--border); border-radius: 12px;
+  color: var(--muted); cursor: pointer; transition: .2s;
+}
+.uploader:hover { border-color: var(--accent); color: var(--text); }
+
+#preview {
+  display: none; max-width: 100%; max-height: 280px; margin-top: 12px;
+  border-radius: 12px; border: 1px solid var(--border);
+}
+
+.actions { display: flex; align-items: center; gap: 12px; margin-top: 14px; }
+button#predict {
+  padding: 10px 16px; border-radius: 10px; border: 0;
+  background: linear-gradient(180deg, var(--accent), #4b82ff);
+  color: white; font-weight: 600; cursor: pointer; box-shadow: 0 6px 18px rgba(80,120,255,.35);
+}
+#status { color: var(--muted); font-size: .9rem; }
+
+.result { margin-top: 12px; display: grid; gap: 8px; }
+.row { display: grid; grid-template-columns: 110px 1fr 60px; gap: 10px; align-items: center; }
+.label { color: var(--text); }
+.bar   { background: #1a2448; border-radius: 10px; height: 10px; overflow: hidden; }
+.fill  { height: 100%; background: linear-gradient(90deg, var(--accent-2), #4bfbd2); width: 0%; transition: width .6s; }
+.score { text-align: right; color: var(--muted); }
+
+footer { margin: 18px 0 40px; color: var(--muted); text-align: center; }
